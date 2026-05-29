@@ -1,0 +1,20 @@
+# Local database (per-deployment, not source)
+inventory.db
+inventory.db-wal
+inventory.db-shm
+*.sqlite
+*.sqlite3
+
+# Secrets / config
+.env
+secrets.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS noise
+Thumbs.db
+.DS_Store
